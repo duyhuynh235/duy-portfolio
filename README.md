@@ -17,27 +17,6 @@
 
 ---
 
-## 📂 Cấu Trúc Thư Mục
-
-```text
-Portfolio/
-├── index.html
-├── README.md
-├── .gitignore
-└── assets/
-    ├── css/
-    │   └── style.css
-    ├── js/
-    │   └── main.js
-    └── images/
-        ├── favicon.svg
-        └── developer-workspace.svg
-```
-
----
-
-
----
 
 ## 📬 Liên Hệ
 
