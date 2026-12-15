@@ -36,11 +36,6 @@ Portfolio/
 
 ---
 
-## 🛠️ Công Nghệ Sử Dụng
-
-* **Giao diện & Bố cục:** HTML5, CSS3, Bootstrap 5.3 CDN, Bootstrap Icons
-* **Kiểu chữ & Đồ họa:** Google Fonts (Inter, JetBrains Mono), Vector SVG
-* **Tương tác:** JavaScript (Dark / Light Theme Toggle, localStorage)
 
 ---
 
